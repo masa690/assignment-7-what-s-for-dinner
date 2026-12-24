@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="top-bar">
+      <div class="brand">
+        <div class="brand-icon"><i class="fas fa-utensils"></i></div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="top-icons">
+        <i class="fas fa-bookmark"></i>
+        <i class="fas fa-history"></i>
+        <i class="fas fa-cog"></i>
+        <img src="images/avatar.jpg" alt="Profile" />
+      </div>
+    </nav>
+
+    <main class="page">
+      <div class="recipe-card">
+        <div class="row g-0">
+          <div class="col-lg-5">
+            <div class="recipe-photo">
+              <img id="mealImage" src="images/1.avif" alt="" />
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <strong id="mealRating"></strong>
+                <span id="mealReviews"></span>
+              </div>
+              <div class="times">
+                <div>
+                  <i class="fas fa-clock text-orange"></i>
+                  <span>Prep Time</span>
+                  <strong id="prepTime"></strong>
+                </div>
+                <div>
+                  <i class="fas fa-fire-burner text-red"></i>
+                  <span>Cook Time</span>
+                  <strong id="cookTime"></strong>
+                </div>
+                <div>
+                  <i class="fas fa-users text-blue"></i>
+                  <span>Servings</span>
+                  <strong id="servings"></strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="recipe-body">
+              <div class="badges">
+                <span class="badge-level" id="mealLevel"></span>
+                <span class="badge-cuisine" id="mealCuisine"></span>
+              </div>
+
+              <div class="recipe-title">
+                <div>
+                  <h2 id="mealName"></h2>
+                  <p id="mealDescription"></p>
+                </div>
+                <div class="title-icons">
+                  <span><i class="fas fa-bookmark"></i></span>
+                  <span><i class="fas fa-share-nodes"></i></span>
+                </div>
+              </div>
+
+              <div id="timeWarning"></div>
+
+              <ul class="nav recipe-tabs" role="tablist">
+                <li role="presentation">
+                  <button class="active" type="button" role="tab" data-bs-toggle="tab" data-bs-target="#ingredientsTab">
+                    <i class="fas fa-list-check"></i> Ingredients
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button type="button" role="tab" data-bs-toggle="tab" data-bs-target="#instructionsTab">
+                    <i class="fas fa-book-open"></i> Instructions
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button type="button" role="tab" data-bs-toggle="tab" data-bs-target="#nutritionTab">
+                    <i class="fas fa-chart-pie"></i> Nutrition
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button type="button" role="tab" data-bs-toggle="tab" data-bs-target="#tipsTab">
+                    <i class="fas fa-lightbulb"></i> Chef's Tips
+                  </button>
+                </li>
+              </ul>
+
+              <div class="tab-content recipe-content">
+                <div class="tab-pane fade show active" id="ingredientsTab" role="tabpanel"></div>
+                <div class="tab-pane fade" id="instructionsTab" role="tabpanel"></div>
+                <div class="tab-pane fade" id="nutritionTab" role="tabpanel"></div>
+                <div class="tab-pane fade" id="tipsTab" role="tabpanel"></div>
+              </div>
+
+              <button class="try-btn" type="button" onclick="showRandomMeal()">
+                <i class="fas fa-shuffle"></i> Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
